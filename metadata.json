@@ -1,0 +1,7 @@
+{
+  "name": "Apotek Sehat Bersama",
+  "description": "Website Resmi Apotek Sehat Bersama - Katalog Obat Lengkap, Cek Ketersediaan, Konsultasi Apoteker & Dashboard Manajemen Farmasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
